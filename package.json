@@ -1,0 +1,16 @@
+{
+  "name": "enveloppe-server",
+  "version": "1.0.0",
+  "description": "Serveur simple pour l'animation d'enveloppe",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": ["envelope", "animation", "server"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
